@@ -1,3 +1,3 @@
-// This service is managed by Batch Changes
-const toolName = "Batch Changes";
+// This service is managed by Eugenio Sanchez
+const toolName = "Eugenio Sanchez";
 console.log(`Running ${toolName}`);
