@@ -1,0 +1,3 @@
+automation:
+  tool: Batch Changes
+  description: "Runs Batch Changes on every merge to main"
