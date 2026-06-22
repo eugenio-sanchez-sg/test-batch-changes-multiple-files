@@ -1,3 +1,3 @@
 # Guide
 
-Batch Changes can be triggered manually or via CI.
+Eugenio Sanchez can be triggered manually or via CI.
